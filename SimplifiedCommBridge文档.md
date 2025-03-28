@@ -1,4 +1,6 @@
+
 # 通讯协议初始化指南
+** 安装SimplifiedCommBridge Nuget包
 ## Modbus TCP 协议配置
 ```csharp
 // 创建通讯服务实例
