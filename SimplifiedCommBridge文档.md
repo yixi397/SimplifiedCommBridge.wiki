@@ -14,7 +14,7 @@ commService.Protocols.Add("ModbusTCP", new ModbusTcpProtocol());
 commService.ConfigureProtocol("ModbusTCP", new Dictionary<string, object>
 {
     {"IP", "127.0.0.1" },  // 设备IP地址
-    {"Port", 502 }         // Modbus默认端口
+    {"Port", 502 }         // Modbus端口
 });
 ```
 ### ModbusTCP构造函数
@@ -64,7 +64,19 @@ ushort GetModbusAddress(string AddressName)
 
 }
 ```
-
+## 西门子PLC 协议配置
+```csharp
+ // 配置S7连接参数
+ commService.Protocols.Add("SiemensS7", new S7Protocol());
+ commService.ConfigureProtocol("SiemensS7", new Dictionary<string, object>
+     {
+         { "IP", "127.0.0.1" },
+         { "Pord", 503},
+         { "Rack", 0 },
+         { "Slot", 1 },
+         { "CpuType", S7.Net.CpuType.S71200 }
+     });
+```
 
 
 
