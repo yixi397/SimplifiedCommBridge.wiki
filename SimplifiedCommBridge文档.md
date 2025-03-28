@@ -84,7 +84,7 @@ var bo1= commService.Protocols["SiemensS7"].IsConnected;
 var bo2 = commService.Protocols["ModbusTCP"].IsConnected;
 ```
 ## 读取数据
-**变量地址定义时尽量集中，实现批量读取，提供轮询效率
+**变量地址定义时尽量集中，实现批量读取，提高轮询效率
 ### 1 添加变量到集合
 ```csharp
  //添加西门子变量示例
