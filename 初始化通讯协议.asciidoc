@@ -1,0 +1,27 @@
+# 通讯协议初始化指南
+## Modbus TCP 协议配置
+### 基础配置方法
+```csharp
+// 创建通讯服务实例
+var commService = new CommunicationService();
+
+// 初始化协议字典
+commService.Protocols = new Dictionary<string, ICommunicationProtocol>();
+
+// 添加Modbus TCP协议
+commService.Protocols.Add("ModbusTCP", new ModbusTcpProtocol());
+
+// 配置协议参数
+commService.ConfigureProtocol("ModbusTCP", new Dictionary<string, object>
+{
+    {"IP", "127.0.0.1" },  // 设备IP地址
+    {"Port", 502 }         // Modbus默认端口
+});
+
+
+
+
+
+
+
+
