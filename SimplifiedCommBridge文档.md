@@ -19,7 +19,8 @@ commService.ConfigureProtocol("ModbusTCP", new Dictionary<string, object>
 ```
 ### ModbusTCP构造函数
 ```csharp
-//在构造modbus协议时可以传入地址转换方法
+//在构造modbus协议时可以传入地址转换方法，比如将plc地址X0转换为对应的modbusTCP地址，这样在定义
+变量的时候会方便很多
 commService.Protocols = new Dictionary<string, ICommunicationProtocol>(GetModbusAddress);
 //汇川H5U地址转换为modbus地址示例
 Dictionary<string, ushort> ModbusAddDic = new Dictionary<string, ushort>()
