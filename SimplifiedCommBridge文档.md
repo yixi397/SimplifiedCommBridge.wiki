@@ -1,5 +1,5 @@
 
-# 通讯协议初始化指南
+# 初始化
 ** 安装SimplifiedCommBridge Nuget包
 ## Modbus TCP 协议配置
 ```csharp
@@ -80,14 +80,14 @@ ushort GetModbusAddress(string AddressName)
          { "CpuType", S7.Net.CpuType.S71200 }
      });
 ```
-## 获取连接状态
+# 获取连接状态
 ```csharp
 var bo1= commService.Protocols["SiemensS7"].IsConnected;
 var bo2 = commService.Protocols["ModbusTCP"].IsConnected;
 ```
-## 读取数据
+# 读取数据
 **变量地址定义时尽量集中，实现批量读取，提高轮询效率
-### 1 添加变量到集合
+## 1 添加变量到集合
 ```csharp
  //添加西门子变量示例
 commService.Variables.Add(new Variable
@@ -159,11 +159,11 @@ commService.Variables.Add(new Variable
 
 });
 ```
-### 2 启动轮询
+## 2 启动轮询
 ```csharp
   commService.StartPolling(100);
 ```
-### 3 订阅值改变事件
+## 3 订阅值改变事件
 ```csharp
  foreach(var v in commService.Variables)
  {
@@ -180,11 +180,11 @@ void Variable_PropertyChanged(object? sender, System.ComponentModel.PropertyChan
 }
 
 ```
-## 单个写入
+# 单个写入
 ```csharp
 commService.Write(commService.Variables[0]);
 ```
-## 批量写入
+# 批量写入
 ```csharp
 List<Variable> listvar = new List<Variable>();
 listvar.Add(commService.Variables[0]);
@@ -197,7 +197,7 @@ listvar.Add(commService.Variables[3]);
 listvar[0].SetValue = 1.55;
 commService.Write(listvar);
 ```
-## 获取日志信息
+# 获取日志信息
 ```csharp
 commService.LogEvent += CommService_LogEventHandler;
 void CommService_LogEventHandler(object sender, LogEventArgs logEventArgs)
