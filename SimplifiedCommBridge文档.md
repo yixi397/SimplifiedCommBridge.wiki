@@ -94,7 +94,7 @@ commService.Variables.Add(new Variable
 {
     Name = "SiemensS7test1",
     Address = "DB1.DBX0.1",
-    DataType = DataTypeVariable.Bool,
+    DataType = VarTypeEnum.Bool,
     ProtocolName = "SiemensS7"
 });
 
@@ -102,7 +102,7 @@ commService.Variables.Add(new Variable
 {
     Name = "SiemensS7test2",
     Address = "DB1.DBW4",
-    DataType = DataTypeVariable.Short,
+    DataType = VarTypeEnum.Short,
     ProtocolName = "SiemensS7"
 });
 
@@ -110,7 +110,7 @@ commService.Variables.Add(new Variable
 {
     Name = "SiemensS7test3",
     Address = "DB1.DBD30",
-    DataType = DataTypeVariable.Int32,
+    DataType = VarTypeEnum.Int32,
     ProtocolName = "SiemensS7"
 });
 
@@ -118,7 +118,7 @@ commService.Variables.Add(new Variable
 {
     Name = "SiemensS7test4",
     Address = "DB1.DBD20",
-    DataType = DataTypeVariable.Float,
+    DataType = VarTypeEnum.Float,
     ProtocolName = "SiemensS7"
 });
 
@@ -127,7 +127,7 @@ commService.Variables.Add(new Variable
 {
     Name = "ModbusTest1",
     Address = "0",
-    DataType = DataTypeVariable.Bool,
+    DataType = VarTypeEnum.Bool,
     ProtocolName = "ModbusTCP",
 
 });
@@ -136,7 +136,7 @@ commService.Variables.Add(new Variable
 {
     Name = "ModbusTest2",
     Address = "10",
-    DataType = DataTypeVariable.Short,
+    DataType = VarTypeEnum.Short,
     ProtocolName = "ModbusTCP",
 
 });
@@ -145,7 +145,7 @@ commService.Variables.Add(new Variable
 {
     Name = "ModbusTest3",
     Address = "20",
-    DataType = DataTypeVariable.Int32,
+    DataType = VarTypeEnum.Int32,
     ProtocolName = "ModbusTCP",
 
 });
@@ -154,7 +154,7 @@ commService.Variables.Add(new Variable
 {
     Name = "ModbusTest4",
     Address = "30",
-    DataType = DataTypeVariable.Float,
+    DataType = VarTypeEnum.Float,
     ProtocolName = "ModbusTCP",
 
 });
